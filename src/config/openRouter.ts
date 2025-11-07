@@ -1,7 +1,8 @@
 import { OpenRouter } from "@openrouter/sdk";
 import type { ChatGenerationParams } from "@openrouter/sdk/esm/models";
 import env from "../../env";
-env
+
+
 const client = new OpenRouter({
   apiKey: env?.OPENROUTER_API_KEY || "",
   userAgent: "build-in-public v1.0.0",
